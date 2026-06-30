@@ -1,0 +1,420 @@
+[
+  {
+    "candidate_id": "cand_7f31efbc88e2",
+    "full_name": "Jane Doe",
+    "emails": [
+      "jane.doe@example.com"
+    ],
+    "phones": [
+      "+14155552671"
+    ],
+    "location": {
+      "city": "San Francisco",
+      "region": null,
+      "country": "US"
+    },
+    "links": {
+      "linkedin": null,
+      "github": null,
+      "portfolio": null,
+      "other": []
+    },
+    "headline": "Senior Backend Engineer",
+    "years_experience": null,
+    "skills": [
+      "AWS",
+      "PostgreSQL",
+      "Python",
+      "Go",
+      "Kubernetes",
+      "SQL"
+    ],
+    "experience": [
+      {
+        "company": "Acme Corporation",
+        "title": "Sr. Backend Engineer",
+        "start": null,
+        "end": "PRESENT",
+        "summary": null
+      },
+      {
+        "company": "Acme Corp",
+        "title": "Senior Backend Engineer",
+        "start": null,
+        "end": "PRESENT",
+        "summary": null
+      }
+    ],
+    "education": [],
+    "provenance": [
+      {
+        "field": "phones",
+        "source": "resume",
+        "method": "union"
+      },
+      {
+        "field": "phones",
+        "source": "ats_json",
+        "method": "union"
+      },
+      {
+        "field": "phones",
+        "source": "recruiter_csv",
+        "method": "union"
+      },
+      {
+        "field": "skills",
+        "source": "resume",
+        "method": "union"
+      },
+      {
+        "field": "skills",
+        "source": "ats_json",
+        "method": "union"
+      },
+      {
+        "field": "emails",
+        "source": "resume",
+        "method": "union"
+      },
+      {
+        "field": "emails",
+        "source": "ats_json",
+        "method": "union"
+      },
+      {
+        "field": "emails",
+        "source": "recruiter_csv",
+        "method": "union"
+      },
+      {
+        "field": "full_name",
+        "source": "recruiter_csv",
+        "method": "winner"
+      },
+      {
+        "field": "full_name",
+        "source": "ats_json",
+        "method": "winner"
+      },
+      {
+        "field": "full_name",
+        "source": "resume",
+        "method": "winner"
+      },
+      {
+        "field": "location",
+        "source": "ats_json",
+        "method": "winner"
+      },
+      {
+        "field": "headline",
+        "source": "recruiter_csv",
+        "method": "winner"
+      },
+      {
+        "field": "headline",
+        "source": "ats_json",
+        "method": "conflicting_discarded"
+      },
+      {
+        "field": "experience",
+        "source": "ats_json",
+        "method": "concat+dedupe"
+      },
+      {
+        "field": "experience",
+        "source": "recruiter_csv",
+        "method": "concat+dedupe"
+      },
+      {
+        "field": "candidate_id",
+        "source": "system",
+        "method": "hash(match_key)"
+      }
+    ],
+    "overall_confidence": 0.897,
+    "field_confidence": {
+      "phones": 0.99,
+      "skills": 0.88,
+      "emails": 0.99,
+      "full_name": 0.99,
+      "location": 0.8,
+      "headline": 0.7,
+      "experience": 0.93
+    }
+  },
+  {
+    "candidate_id": "cand_0647a10496e3",
+    "full_name": "Maria Garcia",
+    "emails": [
+      "maria.garcia@example.com"
+    ],
+    "phones": [
+      "+16505551234"
+    ],
+    "location": {
+      "city": "Palo Alto",
+      "region": null,
+      "country": "US"
+    },
+    "links": {
+      "linkedin": "https://linkedin.com/in/mariagarcia",
+      "github": null,
+      "portfolio": null,
+      "other": []
+    },
+    "headline": "Data Scientist",
+    "years_experience": null,
+    "skills": [
+      "Machine Learning",
+      "Python",
+      "SQL"
+    ],
+    "experience": [
+      {
+        "company": "Globex Inc",
+        "title": "Data Scientist",
+        "start": null,
+        "end": "PRESENT",
+        "summary": null
+      },
+      {
+        "company": "Globex Inc",
+        "title": "Data Scientist",
+        "start": "2022-03",
+        "end": "PRESENT",
+        "summary": "Forecasting models for supply chain."
+      }
+    ],
+    "education": [
+      {
+        "institution": "UC Berkeley",
+        "degree": "MS",
+        "field": "Statistics",
+        "end_year": 2021
+      }
+    ],
+    "provenance": [
+      {
+        "field": "phones",
+        "source": "ats_json",
+        "method": "union"
+      },
+      {
+        "field": "phones",
+        "source": "recruiter_csv",
+        "method": "union"
+      },
+      {
+        "field": "skills",
+        "source": "ats_json",
+        "method": "union"
+      },
+      {
+        "field": "emails",
+        "source": "ats_json",
+        "method": "union"
+      },
+      {
+        "field": "links",
+        "source": "linkedin",
+        "method": "union"
+      },
+      {
+        "field": "full_name",
+        "source": "recruiter_csv",
+        "method": "winner"
+      },
+      {
+        "field": "full_name",
+        "source": "ats_json",
+        "method": "winner"
+      },
+      {
+        "field": "full_name",
+        "source": "linkedin",
+        "method": "winner"
+      },
+      {
+        "field": "location",
+        "source": "ats_json",
+        "method": "winner"
+      },
+      {
+        "field": "headline",
+        "source": "recruiter_csv",
+        "method": "winner"
+      },
+      {
+        "field": "headline",
+        "source": "ats_json",
+        "method": "winner"
+      },
+      {
+        "field": "headline",
+        "source": "linkedin",
+        "method": "conflicting_discarded"
+      },
+      {
+        "field": "education",
+        "source": "linkedin",
+        "method": "concat+dedupe"
+      },
+      {
+        "field": "experience",
+        "source": "linkedin",
+        "method": "concat+dedupe"
+      },
+      {
+        "field": "experience",
+        "source": "ats_json",
+        "method": "concat+dedupe"
+      },
+      {
+        "field": "experience",
+        "source": "recruiter_csv",
+        "method": "concat+dedupe"
+      },
+      {
+        "field": "candidate_id",
+        "source": "system",
+        "method": "hash(match_key)"
+      }
+    ],
+    "overall_confidence": 0.832,
+    "field_confidence": {
+      "phones": 0.93,
+      "skills": 0.8,
+      "emails": 0.8,
+      "links": 0.7,
+      "full_name": 0.99,
+      "location": 0.8,
+      "headline": 0.78,
+      "education": 0.7,
+      "experience": 0.99
+    }
+  },
+  {
+    "candidate_id": "cand_3744b9902020",
+    "full_name": "Garbage Record",
+    "emails": [],
+    "phones": [],
+    "location": {
+      "city": null,
+      "region": null,
+      "country": null
+    },
+    "links": {
+      "linkedin": null,
+      "github": null,
+      "portfolio": null,
+      "other": []
+    },
+    "headline": null,
+    "years_experience": null,
+    "skills": [],
+    "experience": [],
+    "education": [],
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "ats_json",
+        "method": "winner"
+      },
+      {
+        "field": "candidate_id",
+        "source": "system",
+        "method": "hash(match_key)"
+      }
+    ],
+    "overall_confidence": 0.8,
+    "field_confidence": {
+      "full_name": 0.8
+    }
+  },
+  {
+    "candidate_id": "cand_7640229cacb3",
+    "full_name": "John Smith",
+    "emails": [
+      "john.smith@example.com"
+    ],
+    "phones": [
+      "+14155559981"
+    ],
+    "location": {
+      "city": null,
+      "region": null,
+      "country": null
+    },
+    "links": {
+      "linkedin": null,
+      "github": null,
+      "portfolio": null,
+      "other": []
+    },
+    "headline": "Product Manager",
+    "years_experience": null,
+    "skills": [],
+    "experience": [
+      {
+        "company": null,
+        "title": "Product Manager",
+        "start": null,
+        "end": "PRESENT",
+        "summary": null
+      }
+    ],
+    "education": [],
+    "provenance": [
+      {
+        "field": "phones",
+        "source": "recruiter_notes",
+        "method": "union"
+      },
+      {
+        "field": "phones",
+        "source": "recruiter_csv",
+        "method": "union"
+      },
+      {
+        "field": "emails",
+        "source": "recruiter_csv",
+        "method": "union"
+      },
+      {
+        "field": "full_name",
+        "source": "recruiter_csv",
+        "method": "winner"
+      },
+      {
+        "field": "full_name",
+        "source": "recruiter_notes",
+        "method": "winner"
+      },
+      {
+        "field": "headline",
+        "source": "recruiter_csv",
+        "method": "winner"
+      },
+      {
+        "field": "experience",
+        "source": "recruiter_csv",
+        "method": "concat+dedupe"
+      },
+      {
+        "field": "candidate_id",
+        "source": "system",
+        "method": "hash(match_key)"
+      }
+    ],
+    "overall_confidence": 0.882,
+    "field_confidence": {
+      "phones": 0.93,
+      "emails": 0.85,
+      "full_name": 0.93,
+      "headline": 0.85,
+      "experience": 0.85
+    }
+  }
+]

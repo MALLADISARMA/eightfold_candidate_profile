@@ -1,0 +1,12 @@
+Jane Doe
+jane.doe@example.com | (415) 555-2671 | San Francisco, CA
+
+Summary
+Senior backend engineer with 8 years of experience building distributed
+systems in Python and Go. Strong background in AWS and Kubernetes.
+
+Experience
+Acme Corp -- Senior Backend Engineer (2021 - Present)
+Built the core payments service handling 2M tx/day.
+
+Skills: Python, Go, AWS, Kubernetes, PostgreSQL

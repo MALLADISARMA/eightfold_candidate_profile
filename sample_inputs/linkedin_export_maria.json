@@ -1,0 +1,11 @@
+{
+  "name": "Maria Garcia",
+  "headline": "Data Scientist at Globex | ML & Analytics",
+  "profile_url": "https://linkedin.com/in/mariagarcia",
+  "experience": [
+    {"company": "Globex Inc", "title": "Data Scientist", "start": "2022-03", "end": "Present", "summary": "Forecasting models for supply chain."}
+  ],
+  "education": [
+    {"institution": "UC Berkeley", "degree": "MS", "field": "Statistics", "end_year": 2021}
+  ]
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "candidate_name": "Jane Doe",
+    "email_address": "JANE.DOE@example.com",
+    "contact_phone": "+1 415 555 2671",
+    "employer": "Acme Corporation",
+    "job_title": "Sr. Backend Engineer",
+    "tech_skills": ["Python", "AWS", "Postgres"],
+    "summary": "Backend engineer focused on distributed systems.",
+    "city": "San Francisco",
+    "country": "US"
+  },
+  {
+    "candidate_name": "Maria Garcia",
+    "email_address": "maria.garcia@example.com",
+    "contact_phone": "650-555-1234",
+    "employer": "Globex Inc",
+    "job_title": "Data Scientist",
+    "skill_list": ["python", "ml", "sql"],
+    "city": "Palo Alto",
+    "country": "United States"
+  },
+  {
+    "name": "Garbage Record",
+    "unexpected_field": "???"
+  }
+]
